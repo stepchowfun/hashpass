@@ -1,5 +1,4 @@
 import sha256 from 'fast-sha256';
-import { fromByteArray } from 'base64-js';
 
 const rounds = Math.pow(2, 16);
 
@@ -12,5 +11,6 @@ export default function hashpass(domain: string, universalPassword: string): str
     bytes = sha256(bytes);
   }
 
-  return fromByteArray(bytes).slice(0, 16);
+  // Encode the SHA-256 digest as a Base64 password prefix.
+  return btoa(String.fromCharCode(...bytes)).slice(0, 16);
 }

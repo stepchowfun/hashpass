@@ -1,4 +1,3 @@
-// Use the synchronous SHA-256 implementation for the password derivation rounds.
 import { sha256 } from '@noble/hashes/sha2.js';
 
 const rounds = Math.pow(2, 16);

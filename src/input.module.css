@@ -2,7 +2,7 @@
   /* Create a block formatting context to contain margins of descendants. */
   display: flow-root;
 
-  /* Used for positioning the button container (below). */
+  /* Used for positioning the button container (below) */
   position: relative;
 
   width: 320px;
